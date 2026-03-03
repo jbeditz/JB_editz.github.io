@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JB_editz | Digital Professional</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: white;
+      scroll-behavior: smooth;
+      background: linear-gradient(-45deg, #0f0f0f, #1a1a2e, #111827, #000000);
+      background-size: 400% 400%;
+      animation: gradientBG 12s ease infinite;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    section { padding: 100px 20px; }
+    .container { max-width: 1100px; margin: auto; }
+    h1 { font-size: 3.5rem; font-weight: 700; }
+    h2 { font-size: 2.2rem; margin-bottom: 30px; text-align: center; }
+    p { color: #cfcfcf; line-height: 1.6; }
+
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      animation: fadeIn 1.5s ease-in;
+    }
+
+    .hero p { margin: 20px 0; font-size: 1.2rem; }
+
+    .btn {
+      padding: 12px 28px;
+      background: #5865F2;
+      border-radius: 30px;
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+      transition: 0.3s ease;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      background: #4752c4;
+      transform: scale(1.07);
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      padding: 30px;
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      background: rgba(255,255,255,0.08);
+    }
+
+    .contact { text-align: center; }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.6);
+      color: #888;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>JB_editz</h1>
+    <p>Editor • Developer • Project Manager • Website Creator</p>
+    <p>Discord: <strong>jb_editz.jb</strong></p>
+    <br>
+    <a href="#contact" class="btn">Contact Me</a>
+  </section>
+
+  <!-- About Section -->
+  <section>
+    <div class="container">
+      <h2>About Me</h2>
+      <p>
+        I am a multi-skilled digital professional specializing in video editing, coding,
+        website development, and project management. I help creators and businesses
+        build strong digital presence through modern, responsive, and performance-driven solutions.
+      </p>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section>
+    <div class="container">
+      <h2>Services</h2>
+      <div class="services">
+        <div class="card">
+          <h3>Video Editing</h3>
+          <p>Professional YouTube, social media, and short-form content editing.</p>
+        </div>
+        <div class="card">
+          <h3>Website Development</h3>
+          <p>Modern, responsive, and high-performance websites.</p>
+        </div>
+        <div class="card">
+          <h3>Coding</h3>
+          <p>Clean and efficient frontend & backend solutions.</p>
+        </div>
+        <div class="card">
+          <h3>Project Management</h3>
+          <p>Organized workflows, team coordination, and delivery-focused management.</p>
+        </div>
+        <div class="card">
+          <h3>Discord Server Management</h3>
+          <p>Professional Discord setup, moderation systems, bots configuration, and community growth strategies.</p>
+        </div>
+        <div class="card">
+          <h3>Minecraft Server Creation</h3>
+          <p>Custom Minecraft server setup, plugin configuration, permissions, and performance optimization.</p>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Open for freelance and long-term collaborations.</p>
+    <br>
+    <a href="mailto:japbains2012@outlook.com" class="btn">Email Me</a>
+    <br><br>
+    <a href="https://discord.gg/eqnfkgpE" target="_blank" class="btn">Join My Discord Server</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2026 JB_editz. All rights reserved.
+  </footer>
+
+</body>
+</html>
